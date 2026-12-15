@@ -10,7 +10,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import java.util.List;
 
 import com.example.electroniccemetery.R;
-import com.example.electroniccemetery.Plot;
+import com.example.electroniccemetery.models.Plot;
 
 public class PlotAdapter extends RecyclerView.Adapter<PlotAdapter.ViewHolder> {
 

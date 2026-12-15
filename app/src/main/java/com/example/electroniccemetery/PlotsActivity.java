@@ -16,7 +16,7 @@ import java.util.List;
 import com.example.electroniccemetery.api.SupabaseApiService;
 import com.example.electroniccemetery.api.RetrofitClient;
 import com.example.electroniccemetery.adapters.PlotAdapter;
-import com.example.electroniccemetery.Plot;
+import com.example.electroniccemetery.models.Plot;
 
 public class PlotsActivity extends AppCompatActivity implements PlotAdapter.OnPlotClickListener {
 

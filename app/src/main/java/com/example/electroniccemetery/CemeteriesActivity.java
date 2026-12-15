@@ -17,7 +17,7 @@ import java.io.IOException;
 import com.example.electroniccemetery.api.SupabaseApiService;
 import com.example.electroniccemetery.api.RetrofitClient;
 import com.example.electroniccemetery.adapters.CemeteryAdapter;
-import com.example.electroniccemetery.Cemetery;
+import com.example.electroniccemetery.models.Cemetery;
 
 public class CemeteriesActivity extends AppCompatActivity implements CemeteryAdapter.OnCemeteryClickListener {
 

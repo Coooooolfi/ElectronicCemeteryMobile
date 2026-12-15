@@ -44,7 +44,13 @@ public class Deceased {
     public String getLastName() { return lastName; }
     public String getFirstName() { return firstName; }
     public String getOthestvo() { return othestvo; }
-    public String getFullName() { return lastName + " " + firstName + " " + othestvo; }
+    public String getFullName() {
+        if (othestvo == null || othestvo.isEmpty()) {
+            return (lastName + " " + firstName).trim();
+        }
+        return (lastName + " " + firstName + " " + othestvo).trim();
+    }
+
     public String getBirthDate() { return birthDate; }
     public String getDeathDate() { return deathDate; }
     public String getDescription() { return description; }

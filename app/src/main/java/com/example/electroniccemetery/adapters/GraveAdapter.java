@@ -10,7 +10,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import java.util.List;
 
 import com.example.electroniccemetery.R;
-import com.example.electroniccemetery.Grave;
+import com.example.electroniccemetery.models.Grave;
 public class GraveAdapter extends RecyclerView.Adapter<GraveAdapter.ViewHolder> {
 
     private List<Grave> graveList;

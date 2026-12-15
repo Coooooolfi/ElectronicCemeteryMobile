@@ -16,7 +16,7 @@ import java.util.List;
 import com.example.electroniccemetery.api.SupabaseApiService;
 import com.example.electroniccemetery.api.RetrofitClient;
 import com.example.electroniccemetery.adapters.GraveAdapter;
-import com.example.electroniccemetery.Grave;
+import com.example.electroniccemetery.models.Grave;
 
 public class GravesActivity extends AppCompatActivity implements GraveAdapter.OnGraveClickListener {
 

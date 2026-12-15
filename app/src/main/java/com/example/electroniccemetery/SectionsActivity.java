@@ -18,7 +18,7 @@ import java.util.List;
 import com.example.electroniccemetery.api.SupabaseApiService;
 import com.example.electroniccemetery.api.RetrofitClient;
 import com.example.electroniccemetery.adapters.SectionAdapter;
-import com.example.electroniccemetery.Section;
+import com.example.electroniccemetery.models.Section;
 
 public class SectionsActivity extends AppCompatActivity implements SectionAdapter.OnSectionClickListener {
 

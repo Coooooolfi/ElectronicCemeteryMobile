@@ -11,7 +11,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import java.util.List;
 
 import com.example.electroniccemetery.R;
-import com.example.electroniccemetery.Cemetery;
+import com.example.electroniccemetery.models.Cemetery;
 
 public class CemeteryAdapter extends RecyclerView.Adapter<CemeteryAdapter.ViewHolder> {
 

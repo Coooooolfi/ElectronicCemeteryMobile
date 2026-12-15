@@ -1,4 +1,4 @@
-package com.example.electroniccemetery;
+package com.example.electroniccemetery.models;
 
 import com.google.gson.annotations.SerializedName;
 

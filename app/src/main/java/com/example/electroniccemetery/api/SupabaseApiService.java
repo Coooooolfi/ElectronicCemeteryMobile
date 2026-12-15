@@ -5,10 +5,10 @@ import retrofit2.http.GET;
 import retrofit2.http.Query;
 import java.util.List;
 
-import com.example.electroniccemetery.Cemetery;
-import com.example.electroniccemetery.Section;
-import com.example.electroniccemetery.Plot;
-import com.example.electroniccemetery.Grave;
+import com.example.electroniccemetery.models.Cemetery;
+import com.example.electroniccemetery.models.Section;
+import com.example.electroniccemetery.models.Plot;
+import com.example.electroniccemetery.models.Grave;
 import com.example.electroniccemetery.models.Deceased;
 
 public interface SupabaseApiService {

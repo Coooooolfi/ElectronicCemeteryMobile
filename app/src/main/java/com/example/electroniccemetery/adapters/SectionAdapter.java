@@ -10,7 +10,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import java.util.List;
 
 import com.example.electroniccemetery.R;
-import com.example.electroniccemetery.Section;
+import com.example.electroniccemetery.models.Section;
 
 public class SectionAdapter extends RecyclerView.Adapter<SectionAdapter.ViewHolder> {
 
